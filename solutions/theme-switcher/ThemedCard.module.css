@@ -1,0 +1,20 @@
+.card {
+  padding: 24px;
+  border-radius: 8px;
+  margin-top: 12px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.light {
+  composes: card;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  border: 1px solid #ddd;
+}
+
+.dark {
+  composes: card;
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  border: 1px solid #333;
+}

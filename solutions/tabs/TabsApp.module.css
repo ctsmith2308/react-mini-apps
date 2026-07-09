@@ -1,0 +1,29 @@
+.container {
+  max-width: 500px;
+}
+
+.tabList {
+  display: flex;
+  border-bottom: 2px solid #ddd;
+}
+
+.tab {
+  padding: 10px 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: -2px;
+  color: #666;
+  border-bottom: 2px solid transparent;
+}
+
+.tabActive {
+  composes: tab;
+  color: #42b983;
+  border-bottom-color: #42b983;
+}
+
+.panel {
+  padding: 16px 0;
+}

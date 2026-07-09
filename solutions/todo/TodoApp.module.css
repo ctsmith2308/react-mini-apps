@@ -1,0 +1,73 @@
+.container {
+  max-width: 480px;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.form {
+  display: flex;
+  gap: 8px;
+}
+
+.input {
+  flex: 1;
+  padding: 8px;
+}
+
+.filters {
+  display: flex;
+  gap: 4px;
+  margin: 12px 0;
+}
+
+.filterBtn {
+  padding: 4px 12px;
+  text-transform: capitalize;
+}
+
+.filterBtnActive {
+  composes: filterBtn;
+  font-weight: bold;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+}
+
+.descriptionDone {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+}
+
+.empty {
+  color: #999;
+  text-align: center;
+  padding: 24px 0;
+}

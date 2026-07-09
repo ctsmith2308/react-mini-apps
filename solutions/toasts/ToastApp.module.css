@@ -1,0 +1,10 @@
+.container {
+  max-width: 400px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
